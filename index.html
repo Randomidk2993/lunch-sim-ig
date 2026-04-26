@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🍕 Lunch Money Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🍕 Lunch Money Simulator</h1>
+      <div id="stats">
+        <span>💰 Money: $<span id="money">0.00</span></span>
+        <span>📦 Stock: <span id="stock">0</span></span>
+        <span>📈 Sold Today: <span id="sold">0</span></span>
+      </div>
+    </header>
+
+    <main>
+      <!-- Sell Panel -->
+      <section class="panel" id="sell-panel">
+        <h2>🛒 Sell Snacks</h2>
+        <p class="subtext">Price per snack: $<span id="sell-price">0.50</span></p>
+        <button id="sell-btn" class="btn btn-green">Sell 1 Snack</button>
+        <button id="sell-10-btn" class="btn btn-green">Sell 10 Snacks</button>
+        <div id="sell-feedback" class="feedback"></div>
+      </section>
+
+      <!-- Restock Panel -->
+      <section class="panel" id="restock-panel">
+        <h2>📦 Restock</h2>
+        <p class="subtext">Cost per snack: $<span id="buy-price">0.25</span></p>
+        <button id="buy-btn" class="btn btn-blue">Buy 10 Snacks ($2.50)</button>
+        <button id="buy-50-btn" class="btn btn-blue">Buy 50 Snacks ($12.50)</button>
+        <div id="restock-feedback" class="feedback"></div>
+      </section>
+
+      <!-- Upgrades Panel -->
+      <section class="panel" id="upgrades-panel">
+        <h2>⚡ Upgrades</h2>
+        <div id="upgrades-list"></div>
+      </section>
+
+      <!-- Log -->
+      <section class="panel" id="log-panel">
+        <h2>📋 Activity Log</h2>
+        <div id="log"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
