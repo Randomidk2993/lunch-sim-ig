@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #1a1a2e;
+  color: #eaeaea;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+#app {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #f5c518;
+  margin-bottom: 10px;
+}
+
+#stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  font-size: 1.1rem;
+  background: #16213e;
+  padding: 12px 20px;
+  border-radius: 10px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.panel {
+  background: #16213e;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #0f3460;
+}
+
+.panel h2 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #f5c518;
+}
+
+.subtext {
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.1s, opacity 0.2s;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-green {
+  background: #2ecc71;
+  color: #fff;
+}
+
+.btn-green:hover:not(:disabled) {
+  background: #27ae60;
+}
+
+.btn-blue {
+  background: #3498db;
+  color: #fff;
+}
+
+.btn-blue:hover:not(:disabled) {
+  background: #2980b9;
+}
+
+.btn-yellow {
+  background: #f39c12;
+  color: #fff;
+}
+
+.btn-yellow:hover:not(:disabled) {
+  background: #d68910;
+}
+
+.feedback {
+  font-size: 0.85rem;
+  color: #2ecc71;
+  min-height: 20px;
+  margin-top: 4px;
+}
+
+.upgrade-item {
+  margin-bottom: 12px;
+  padding: 10px;
+  background: #0f3460;
+  border-radius: 8px;
+}
+
+.upgrade-item p {
+  font-size: 0.8rem;
+  color: #aaa;
+  margin-bottom: 6px;
+}
+
+.upgrade-item .purchased {
+  color: #2ecc71;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+#log-panel {
+  grid-column: 1 / -1;
+}
+
+#log {
+  max-height: 140px;
+  overflow-y: auto;
+  font-size: 0.82rem;
+  color: #ccc;
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+#log p {
+  padding: 2px 0;
+  border-bottom: 1px solid #0f3460;
+}
+
+#log p span {
+  color: #888;
+  margin-right: 6px;
+}
